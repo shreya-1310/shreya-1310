@@ -25,5 +25,5 @@ Final-year Electronics & Communication Engineering student (2027), interested in
 - Full-Stack Development
 
 ### 📫 Connect
-- [LinkedIn](YOUR_LINKEDIN_URL)
+- [LinkedIn](https://www.linkedin.com/in/shreya-chandewar-9b02b7254)
 - [GitHub](https://github.com/shreya-1310)

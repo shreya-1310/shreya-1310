@@ -1,53 +1,29 @@
 ## Hi there 👋
 
-# I'm Shreya Chandewar 👋
+# Hi, I'm Shreya Chandewar 👋
 
-### Aspiring Software Developer | Full-Stack Development
+**Aspiring Software Developer | Full-Stack Development**
 
-I'm a final-year Electronics and Communication Engineering student (2027) interested in software development, full-stack engineering, and emerging technologies.
+Final-year Electronics & Communication Engineering student (2027), interested in building software applications and exploring emerging technologies.
 
-I enjoy learning how software systems work, exploring new technologies, and building applications through practical implementation.
+### 🛠️ Tech Stack
 
-### 💻 Technologies & Tools
+**Languages:** TypeScript · JavaScript · C++ · SQL
 
-**Languages**
-- TypeScript
-- JavaScript
-- C++
-- SQL
+**Frontend:** React.js · Next.js · HTML · CSS
 
-**Frontend**
-- React.js
-- Next.js
-- HTML5
-- CSS3
+**Backend & Database:** FastAPI · REST APIs · PostgreSQL · Supabase · Drizzle ORM
 
-**Backend & Databases**
-- FastAPI
-- REST APIs
-- PostgreSQL
-- Supabase
-- Drizzle ORM
+**AI/ML:** PyTorch · Computer Vision · OpenCV · NumPy
 
-**AI/ML**
-- PyTorch
-- Computer Vision
-- OpenCV
-- NumPy
+**Tools:** Git · GitHub · Streamlit
 
-**Tools**
-- Git
-- GitHub
-- Streamlit
+### 🎯 Currently Learning
+- Data Structures & Algorithms
+- Software Engineering Fundamentals
+- System Design
+- Full-Stack Development
 
-### 🎯 Currently Focused On
-
-- Strengthening programming fundamentals and problem-solving.
-- Learning Data Structures and Algorithms.
-- Improving full-stack development skills.
-- Understanding software engineering and system design.
-- Building projects and learning through experimentation.
-
-### 📫 Connect With Me
-
-- GitHub: https://github.com/shreya-1310
+### 📫 Connect
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [GitHub](https://github.com/shreya-1310)
